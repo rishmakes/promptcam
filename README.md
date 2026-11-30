@@ -1,3 +1,5 @@
+<img src="docs/icon.png" alt="Prompt Cam icon" width="112">
+
 # Prompt Cam: free Mac teleprompter app
 
 A free, tiny Mac teleprompter app that puts your script right under the camera and records video.
