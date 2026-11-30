@@ -1,22 +1,29 @@
-# Prompt Cam
+# Prompt Cam: free Mac teleprompter app
 
-A free Mac app that puts your script right under the camera and records you while it scrolls.
+A free, tiny Mac teleprompter app that puts your script right under the camera and records video.
+
+![Prompt Cam recording view: a scrolling script over the camera preview, with a custom video background](docs/app.jpg)
 
 **Need help? Message me on Instagram: [@rishmakes](https://www.instagram.com/rishmakes/).** It is where I reply fastest.
 
 [Watch the video](https://www.instagram.com/p/DgRgRmgsv6v/) · [rishmakes.com](https://rishmakes.com)
 
-## What it does
+## Features
 
-- **Teleprompter** over your camera preview. Change the text size, speed, width and darkness.
+<img src="docs/settings.png" alt="Settings panel: script, teleprompter, camera and background options" width="260" align="right">
+
+- **Custom backgrounds, including video.** Put your own photo or a looping video (muted) behind you. Keep up to nine ready to switch.
+- **Teleprompter** over your camera preview. Change the text size, speed, width, panel height and darkness.
 - **One button recording.** Press Record or Space: a countdown, then recording and scrolling start together.
-- **Backgrounds.** Put a photo or a looping video behind you, or snap a photo of your empty room.
+- **Snap your empty room** and use it as the background.
 - **Background blur**, and an option to flip only yourself while the background stays.
 - **9:16 guide** so you stay in frame for Reels and Shorts.
 - **Mirrored text** for teleprompter glass.
 - Choose your camera, microphone, quality (720p, 1080p, 4K) and save folder.
 
 Takes are saved as `take-001.mov`, `take-002.mov` and so on, in `Movies/Prompt Cam` unless you choose another folder.
+
+<br clear="right">
 
 ## Download
 
@@ -44,7 +51,7 @@ This installs the app to `~/Applications/Prompt Cam.app`, replacing any copy alr
 
 Questions, bugs, ideas, or just want to connect? Message [@rishmakes on Instagram](https://www.instagram.com/rishmakes/). You can also open an issue here, but Instagram is faster.
 
-I use this app myself and maintain it in my spare time. I am sometimes open to small feature requests and bug fixes, so do ask, but I can't promise when.
+I use Prompt Cam myself and maintain it in my spare time. I am sometimes open to small feature requests and bug fixes, so do ask, but I can't promise when.
 
 ## License
 
